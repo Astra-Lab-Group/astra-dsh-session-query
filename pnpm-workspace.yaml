@@ -1,0 +1,14 @@
+# pnpm dependency-build policy: pnpm refuses to run a dependency install
+# script unless it is approved by name. esbuild is permitted because its
+# postinstall fetches the platform binary that vitest runs on.
+allowBuilds:
+  esbuild: true
+
+# The AH fork boundary: upstream @deepseek-ai/* packages type their session
+# surface against @deepseek-ai/dsh-session, while this package (and the harness
+# it runs in) uses the forked astra-dsh-session.
+overrides:
+  "@deepseek-ai/dsh-session": "npm:astra-dsh-session@0.1.0-alpha.7"
+
+# Our own releases are younger than the age policy's window.
+minimumReleaseAgeExclude: []
