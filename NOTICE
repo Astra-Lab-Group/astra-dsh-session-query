@@ -1,10 +1,12 @@
 Astra Harness
 Copyright 2026 alrcatraz
 
-This project derives from DeepSeek Harness (https://github.com/deepseek-ai/deepseek-harness),
-which is Copyright 2026 DeepSeek and licensed under the MIT License. The upstream
-licence grant continues to apply to the portions it covers; the notice is preserved
-below.
+This project is the Astra fork of `@deepseek-ai/dsh-session-query`
+(https://github.com/deepseek-ai/deepseek-harness), last synchronised from
+DeepSeek Harness at version 0.2.2-rc.3.
+The upstream work is Copyright 2026 DeepSeek and licensed under the MIT
+License. The upstream licence grant continues to apply to the portions it
+covers; the notice is preserved below.
 
 The derivative modifications and additions in this repository are released under
 the GNU Affero General Public License v3.0 (see LICENSE).
