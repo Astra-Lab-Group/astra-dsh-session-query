@@ -16,7 +16,7 @@ import type {
   SessionHandleReadResult,
   SessionPersistenceSnapshot,
 } from '@deepseek-ai/dsh-session-persistence'
-import { type SessionQueryErrorCode } from 'astra-dsh-session-query'
+import { type SessionQueryErrorCode } from '@astra-lab-group/astra-dsh-session-query'
 import { TestSessionQueryEngine } from './test-service.ts'
 
 declare module '@deepseek-ai/dsh-llm' {

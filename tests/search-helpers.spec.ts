@@ -19,7 +19,7 @@ import {
   materializeSessionEventResultFilters,
   materializeSessionResultFilters,
   type SessionQueryErrorCode,
-} from 'astra-dsh-session-query'
+} from '@astra-lab-group/astra-dsh-session-query'
 import { TestSessionQueryEngine } from './test-service.ts'
 
 declare module '@deepseek-ai/dsh-llm' {

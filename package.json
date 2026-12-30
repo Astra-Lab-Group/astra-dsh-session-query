@@ -1,5 +1,5 @@
 {
-  "name": "astra-dsh-session-query",
+  "name": "@astra-lab-group/astra-dsh-session-query",
   "description": "Combined session query service contract with concrete reads, traces, and filters",
   "upstream": {
     "package": "@deepseek-ai/dsh-session-query",
