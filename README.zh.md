@@ -3,7 +3,7 @@ description: "面向消费方与后端作者的统一会话历史查询服务：
 kind: "package-reference"
 ---
 
-# astra-dsh-session-query
+# @astra-lab-group/astra-dsh-session-query
 
 [English](README.md) | 中文
 

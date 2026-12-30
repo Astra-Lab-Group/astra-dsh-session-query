@@ -2,7 +2,7 @@
  * Public records for exact reads and relationship traces over the
  * live-preferred logical session corpus.
  *
- * @module astra-dsh-session-query/types
+ * @module @astra-lab-group/astra-dsh-session-query/types
  */
 
 import type {

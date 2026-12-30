@@ -1,4 +1,4 @@
-import SessionQueryEngine from 'astra-dsh-session-query'
+import SessionQueryEngine from '@astra-lab-group/astra-dsh-session-query'
 import type {
   SessionEventSearchPage,
   SessionEventSearchRequest,
@@ -6,7 +6,7 @@ import type {
   SessionSearchHit,
   SessionSearchPage,
   SessionSearchRequest,
-} from 'astra-dsh-session-query'
+} from '@astra-lab-group/astra-dsh-session-query'
 
 /** Test-only concrete query service for backend-independent behavior. */
 export class TestSessionQueryEngine extends SessionQueryEngine {

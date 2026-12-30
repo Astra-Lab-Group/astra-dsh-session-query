@@ -1,7 +1,7 @@
 /**
  * Service Definition for combined session-history reads, traces, filters, and full-text search.
  *
- * @module astra-dsh-session-query
+ * @module @astra-lab-group/astra-dsh-session-query
  */
 
 import { currentSessionMessageProjections } from '@deepseek-ai/dsh-session-format-catalog/message-projections'

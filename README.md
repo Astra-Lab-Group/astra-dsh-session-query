@@ -3,7 +3,7 @@ description: "The unified session-history query service for consumers and backen
 kind: "package-reference"
 ---
 
-# astra-dsh-session-query
+# @astra-lab-group/astra-dsh-session-query
 
 English | [中文](README.zh.md)
 
